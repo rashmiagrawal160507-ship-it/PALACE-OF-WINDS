@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Hawa Mahal - Historical Place</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background-image:url("hawamahal.jpg");
+background-size:cover;
+background-attachment:fixed;
+color:#333;
+}
+
+/* overlay */
+
+.overlay{
+background:rgba(255,255,255,0.85);
+min-height:100vh;
+padding-bottom:40px;
+}
+
+/* header */
+
+header{
+background:#b71c1c;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* top text */
+
+.tagline{
+font-size:24px;
+font-family:Georgia, serif;
+margin:5px;
+letter-spacing:1px;
+}
+
+/* main title */
+
+.title{
+font-size:46px;
+font-weight:bold;
+font-family:Verdana, sans-serif;
+margin:5px;
+}
+
+/* subtitle */
+
+.subtitle{
+font-size:20px;
+font-style:italic;
+margin:5px;
+}
+
+/* container */
+
+.container{
+width:80%;
+margin:auto;
+text-align:center;
+padding:20px;
+}
+
+/* main image */
+
+.mainimg{
+width:500px;
+max-width:90%;
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,0.4);
+transition:0.4s;
+}
+
+.mainimg:hover{
+transform:scale(1.08);
+}
+
+/* cards */
+
+.card{
+background:white;
+padding:20px;
+margin-top:25px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.card h2{
+color:#c62828;
+}
+
+/* paragraph */
+
+p{
+font-size:18px;
+line-height:1.6;
+}
+
+/* facts layout */
+
+.facts{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:15px;
+}
+
+.factslist{
+text-align:left;
+font-size:18px;
+line-height:1.8;
+padding-left:40px;
+}
+
+.factslist li{
+margin-bottom:8px;
+}
+}
+
+.fact:hover{
+transform:scale(1.05);
+background:#ffd0c7;
+}
+
+/* button */
+
+button{
+background:#c62828;
+color:white;
+border:none;
+padding:12px 20px;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+margin-top:15px;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff5252;
+transform:scale(1.05);
+}
+
+/* footer */
+
+footer{
+background:#b71c1c;
+color:white;
+text-align:center;
+padding:12px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+
+<h2 class="tagline">The Jewel of Rajasthan</h2>
+
+<h1 class="title">Hawa Mahal</h1>
+
+<h3 class="subtitle">-The Palace of Winds</h3>
+
+</header>
+
+<div class="container">
+
+<img src="hawamahal.jpg" class="mainimg">
+
+<div class="card">
+
+<h2>About Hawa Mahal</h2>
+
+<p>
+Hawa Mahal is one of the most famous historical monuments in India. 
+It is also known as the "Palace of Winds" because of its many small windows 
+that allow cool air to flow through the building.
+</p>
+
+<p>
+This beautiful palace is located in Jaipur, Rajasthan. 
+It is one of the most popular tourist attractions and an important symbol of Jaipur city.
+</p>
+
+<p>
+Hawa Mahal was built in the year 1799 by Maharaja Sawai Pratap Singh. 
+The palace was designed by Lal Chand Ustad and made using red and pink sandstone.
+</p>
+
+<p>
+The palace was built so that royal women could watch festivals and street life 
+without being seen by the public. The unique design also helps keep the palace cool.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Interesting Facts</h2>
+
+<ul class="factslist">
+
+<li>Hawa Mahal has 953 small windows called <b>Jharokhas</b>.</li>
+
+<li>The palace shape resembles the <b>crown of Lord Krishna</b>.</li>
+
+<li>It was built using <b>red and pink sandstone</b>.</li>
+
+<li>The windows allow <b>cool breeze</b> to circulate inside the palace.</li>
+
+<li>It is one of the <b>most photographed monuments</b> in Jaipur.</li>
+
+</ul>
+
+<button onclick="alert('Hawa Mahal is one of the most beautiful monuments in India!')">
+Click to Know More
+</button>
+
+</div>
+
+</div>
+
+<footer>
+Thank You For Visiting 🙏
+</footer>
+
+</div>
+
+</body>
+</html>
